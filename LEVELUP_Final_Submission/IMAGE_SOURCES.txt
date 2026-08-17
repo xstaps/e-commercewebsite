@@ -1,0 +1,12 @@
+Image sources used for coursework mock-up
+
+Product photos were downloaded and cropped into local images. For a real commercial website, use owned or properly licensed product photos.
+
+Sources include:
+- Gaming accessory product images from Servisistemas / Prestigio Plaza image search results.
+- USB-C hub / microphone workspace image from Hagibis image result.
+- USB-C hub desk image from Targus image result.
+- Laptop cooling pad image from DeepCool image result.
+- Headset stand image from Cdiscount image result.
+- Desk light image from Best Buy Canada image result.
+- Gaming desk setup image from TechRadar image result.

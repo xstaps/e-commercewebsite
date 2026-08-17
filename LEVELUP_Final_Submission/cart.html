@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | LEVELUP</title>
+  <meta name="description" content="Manage products in the LEVELUP shopping cart.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="LEVELUP home">
+      <img src="media/images/logo.png" alt="LEVELUP Gaming Store">
+    </a>
+
+    <button id="menu-button" class="menu-button" type="button"
+      aria-expanded="false" aria-controls="main-nav">
+      Menu
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart <span class="cart-number">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+<section class="page-heading">
+  <div class="container">
+    <h1>Shopping Cart</h1>
+    <p>
+      The cart is controlled by JavaScript. Customers can increase or decrease
+      quantities, remove items and see the total price update.
+    </p>
+  </div>
+</section>
+
+<section class="container cart-layout">
+  <div id="cart-items" class="cart-items"></div>
+
+  <aside class="cart-summary">
+    <h2>Order Summary</h2>
+
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cart-total">£0.00</strong>
+    </div>
+
+    <p>This is a front-end demonstration, so no real payment is taken.</p>
+  </aside>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <strong>LEVELUP Gaming Store</strong>
+    <p>Student front-end e-commerce project using HTML, CSS and JavaScript.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
